@@ -1,0 +1,21 @@
+{
+    "name": "jawadahmed91/laravel-macroable-extensions",
+    "description": "Extend a dedicated helper with a Laravel macro",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "classmap": [
+            "ReportLabels.php"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit --bootstrap vendor/autoload.php ReportLabelsTest.php"
+    }
+}
